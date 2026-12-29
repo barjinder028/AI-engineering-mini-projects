@@ -1,0 +1,24 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Locally generated model checkpoints
+ANN-implementation/*.pt
+ANN-implementation/*.pth
+
+# Downloaded CIFAR-10 files (the notebook downloads them when needed)
+CNN-image-classification/data/
+CNN-image-classification/*.pt
+CNN-image-classification/*.pth
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints
+.virtual_documents

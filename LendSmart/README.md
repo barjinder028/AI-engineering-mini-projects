@@ -59,6 +59,10 @@ The CSV contains 1,000 records and 20 columns, including applicant attributes, l
 
 The approval classes are not evenly represented, so accuracy alone can hide weak performance on approved applications. The notebook prints a classification report and confusion matrix for each tuned model; compare the positive-class precision, recall, and F1-score alongside the cross-validation results.
 
+### Saved-run observations
+
+After excluding 50 records with unknown outcomes, the notebook uses 950 labeled rows: 652 not approved and 298 approved. Logistic Regression had the best five-fold cross-validation F1 (0.791) and the best test F1 for approvals (0.803), with 0.883 recall and 0.736 precision. Gaussian Naive Bayes had the highest test accuracy (0.874), while KNN made fewer false approvals but missed more approved cases. The confusion matrices show these trade-offs directly. The figures describe one split of this educational dataset and are not recommendations for lending decisions.
+
 ## Scope
 
 This is an educational prediction project using the included dataset. Its predictions are not a basis for real lending decisions. A real approval system would require appropriate data governance, fairness assessment, calibration, monitoring, and review against applicable requirements.
